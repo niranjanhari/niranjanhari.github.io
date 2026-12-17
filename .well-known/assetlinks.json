@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sayl.app",
+      "sha256_cert_fingerprints": [
+        "53:75:32:4A:FB:C2:BD:04:2D:09:88:75:3A:EE:DA:26:6F:7B:C9:00:F8:07:1B:F6:4C:A4:FF:19:B7:2E:46:9B"
+      ]
+    }
+  }
+]
